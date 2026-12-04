@@ -1,0 +1,84 @@
+{
+  "name": "Glasscord Mobile",
+  "description": "Unofficial Liquid Glass inspired mobile port of Glasscord.",
+  "authors": [
+    {
+      "name": "NMWplays",
+      "id": "1041319341628592128"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#17202C"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#202B39"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#131C28"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#17202C"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#202B39"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#263344"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#131C28"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#17202C"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#202B39"
+    ],
+    "CHAT_BACKGROUND": [
+      "#17202C"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#293747"
+    ],
+    "TEXT_NORMAL": [
+      "#F3F6FC"
+    ],
+    "TEXT_DEFAULT": [
+      "#F3F6FC"
+    ],
+    "TEXT_MUTED": [
+      "#AAB9CC"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFFFFF"
+    ],
+    "HEADER_SECONDARY": [
+      "#C5D1DF"
+    ],
+    "TEXT_LINK": [
+      "#A8D8FF"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#FFFFFF20"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#FFFFFF20"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_600": "#17202C",
+    "PRIMARY_630": "#202B39",
+    "PRIMARY_660": "#202B39",
+    "PRIMARY_700": "#131C28",
+    "PRIMARY_800": "#101722",
+    "BRAND_500": "#779BC5"
+  },
+  "background": {
+    "url": "https://i.imgur.com/hpHXrym.png",
+    "blur": 7,
+    "alpha": 0.8,
+    "color": "#17202C"
+  }
+}
