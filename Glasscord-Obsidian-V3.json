@@ -1,0 +1,293 @@
+{
+  "name": "Glasscord - Obsidian Glass V3",
+  "description": "Night Sakura | monochrome translucent navigation, chat and surfaces. Unofficial mobile adaptation of Glasscord.",
+  "authors": [
+    {
+      "name": "NMWplays",
+      "id": "1041319341628592128"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#11111155"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#16161666"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#16161666"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0A0A0A60"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#11111155"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#16161666"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#242424A6"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#242424A6"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#0A0A0A60"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#11111155"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#16161666"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#11111155"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#16161666"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#0A0A0A60"
+    ],
+    "BG_BACKDROP": [
+      "#00000099"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#242424A6"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#242424A6"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#25252580"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#25252580"
+    ],
+    "BACKGROUND_SURFACE_HIGHER": [
+      "#30303099"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#383838B3"
+    ],
+    "CHAT_BACKGROUND": [
+      "#11111155"
+    ],
+    "CHAT_BORDER": [
+      "#FFFFFF33"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#FFFFFF18"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#FFFFFF18"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#FFFFFF22"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#FFFFFF0D"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#FFFFFF10"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#FFFFFF38"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#FFFFFF28"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#FFFFFF20"
+    ],
+    "BG_MOD_FAINT": [
+      "#FFFFFF10"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#FFFFFF19"
+    ],
+    "BG_MOD_STRONG": [
+      "#FFFFFF28"
+    ],
+    "BORDER_FAINT": [
+      "#FFFFFF20"
+    ],
+    "BORDER_SUBTLE": [
+      "#FFFFFF33"
+    ],
+    "BORDER_NORMAL": [
+      "#FFFFFF48"
+    ],
+    "BORDER_STRONG": [
+      "#FFFFFF66"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#25252580"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#1C1C1C80"
+    ],
+    "CARD_PRIMARY_BACKGROUND_DEFAULT": [
+      "#25252580"
+    ],
+    "CARD_SECONDARY_BACKGROUND_DEFAULT": [
+      "#1C1C1C80"
+    ],
+    "INPUT_BACKGROUND": [
+      "#FFFFFF18"
+    ],
+    "INPUT_BORDER": [
+      "#FFFFFF33"
+    ],
+    "TEXT_NORMAL": [
+      "#FFFFFF"
+    ],
+    "TEXT_DEFAULT": [
+      "#FFFFFF"
+    ],
+    "TEXT_MUTED": [
+      "#B4B4B4"
+    ],
+    "TEXT_SUBTLE": [
+      "#C2C2C2"
+    ],
+    "TEXT_STRONG": [
+      "#FFFFFF"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFFFFF"
+    ],
+    "HEADER_SECONDARY": [
+      "#D6D6D6"
+    ],
+    "TEXT_LINK": [
+      "#DADADA"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#D6D6D6"
+    ],
+    "CHANNEL_ICON": [
+      "#BDBDBD"
+    ],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
+      "#AAAAAA"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#CDCDCD"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#999999"
+    ],
+    "INTERACTIVE_TEXT_DEFAULT": [
+      "#D6D6D6"
+    ],
+    "INTERACTIVE_TEXT_HOVER": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_TEXT_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_TEXT_MUTED": [
+      "#999999"
+    ],
+    "ICON_DEFAULT": [
+      "#D6D6D6"
+    ],
+    "ICON_MUTED": [
+      "#B4B4B4"
+    ],
+    "ICON_STRONG": [
+      "#FFFFFF"
+    ],
+    "KEYBOARD": [
+      "#161616"
+    ],
+    "MENTION_FOREGROUND": [
+      "#FFFFFF"
+    ],
+    "MENTION_BACKGROUND": [
+      "#FFFFFF26"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#FFFFFF12"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#FFFFFF1C"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#222222"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#FFFFFF14"
+    ],
+    "BUTTON_SECONDARY_BACKGROUND": [
+      "#FFFFFF18"
+    ],
+    "BUTTON_SECONDARY_BACKGROUND_HOVER": [
+      "#FFFFFF28"
+    ],
+    "BUTTON_SECONDARY_BACKGROUND_ACTIVE": [
+      "#FFFFFF38"
+    ],
+    "BUTTON_PRIMARY_BACKGROUND": [
+      "#FFFFFF35"
+    ],
+    "BUTTON_PRIMARY_BACKGROUND_HOVER": [
+      "#FFFFFF45"
+    ],
+    "BUTTON_PRIMARY_BACKGROUND_ACTIVE": [
+      "#FFFFFF25"
+    ],
+    "BUTTON_PRIMARY_TEXT": [
+      "#FFFFFF"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#F5F5F5",
+    "PRIMARY_200": "#D9D9D9",
+    "PRIMARY_300": "#BEBEBE",
+    "PRIMARY_360": "#A6A6A6",
+    "PRIMARY_400": "#929292",
+    "PRIMARY_460": "#777777",
+    "PRIMARY_500": "#626262",
+    "PRIMARY_530": "#484848",
+    "PRIMARY_560": "#353535",
+    "PRIMARY_600": "#17171788",
+    "PRIMARY_630": "#1C1C1C88",
+    "PRIMARY_660": "#15151577",
+    "PRIMARY_700": "#10101077",
+    "PRIMARY_730": "#0D0D0D77",
+    "PRIMARY_760": "#0A0A0A77",
+    "PRIMARY_800": "#08080877",
+    "PRIMARY_900": "#00000099",
+    "BRAND_260": "#EBEBEB",
+    "BRAND_300": "#DADADA",
+    "BRAND_360": "#C8C8C8",
+    "BRAND_400": "#B0B0B0",
+    "BRAND_430": "#989898",
+    "BRAND_460": "#777777",
+    "BRAND_500": "#595959",
+    "BRAND_530": "#505050",
+    "BRAND_560": "#484848",
+    "BRAND_600": "#3E3E3E",
+    "BRAND_630": "#343434",
+    "BRAND_660": "#292929",
+    "BRAND_700": "#242424",
+    "BRAND_800": "#141414",
+    "WHITE_500": "#FFFFFF"
+  },
+  "background": {
+    "url": "https://cdn.jsdelivr.net/gh/N1mos3q/glass-theme-discor-mobile@main/7717.jpg",
+    "blur": 0,
+    "alpha": 0.38,
+    "color": "#101010"
+  }
+}
