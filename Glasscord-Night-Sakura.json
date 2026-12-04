@@ -1,0 +1,84 @@
+{
+  "name": "Glasscord Night Sakura",
+  "description": "Dark glass-inspired mobile theme with night sakura wallpaper.",
+  "authors": [
+    {
+      "name": "NMWplays",
+      "id": "1041319341628592128"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#101110"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#171816"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0B0C0B"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#101110"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#171816"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#20211F"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#0B0C0B"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#101110"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#171816"
+    ],
+    "CHAT_BACKGROUND": [
+      "#101110"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#242522"
+    ],
+    "TEXT_NORMAL": [
+      "#F0EDE8"
+    ],
+    "TEXT_DEFAULT": [
+      "#F0EDE8"
+    ],
+    "TEXT_MUTED": [
+      "#A29F98"
+    ],
+    "HEADER_PRIMARY": [
+      "#F8F5F0"
+    ],
+    "HEADER_SECONDARY": [
+      "#C9C4BB"
+    ],
+    "TEXT_LINK": [
+      "#D9BFB0"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#FFFFFF20"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#FFFFFF18"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_600": "#101110",
+    "PRIMARY_630": "#171816",
+    "PRIMARY_660": "#171816",
+    "PRIMARY_700": "#0B0C0B",
+    "PRIMARY_800": "#080908",
+    "BRAND_500": "#C7AFA0"
+  },
+  "background": {
+    "url": "https://cdn.jsdelivr.net/gh/N1mos3q/glass-theme-discor-mobile@main/7717.jpg",
+    "blur": 0,
+    "alpha": 0.65,
+    "color": "#101110"
+  }
+}
